@@ -6,17 +6,17 @@ import static javax.swing.UIManager.getString;
 
 public class Main {
     public static void main(String[] args) throws  Exception {
-//        databaseRead();
-//        databaseInsertHard();
-//        databaseInsertString();
-//        databasePrepredStatement();
-//        databaseDelete();
-//        databaseUpdate();
-//        databaseStoredProcedure();
-//        databaseStoredProcedureParamater();
-//        databaseStoredProcedureOutParamater();
-//        databaseCommit();
-//        databaseBatch();
+       databaseRead();
+       databaseInsertHard();
+       databaseInsertString();
+       databasePrepredStatement();
+       databaseDelete();
+       databaseUpdate();
+       databaseStoredProcedure();
+       databaseStoredProcedureParamater();
+       databaseStoredProcedureOutParamater();
+       databaseCommit();
+       databaseBatch();
     databaseRollback();
     }
     public static  void databaseRead() throws  Exception{
